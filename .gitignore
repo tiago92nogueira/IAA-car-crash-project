@@ -3,6 +3,10 @@
 
 # ANSR restricted datasets
 data/raw/*
+data/interim/*
+data/processed/*
+
+reports/*
 
 # Jupyter
 .ipynb_checkpoints/
