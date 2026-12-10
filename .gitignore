@@ -15,3 +15,6 @@ reports/*
 # Python
 __pycache__/
 *.pyc
+
+# Local backups created before methodology changes
+backups/
